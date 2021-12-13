@@ -6,8 +6,8 @@ This wiki page is a living document to track the package upgrade process for fec
 * [Issue #18](https://github.com/fecgov/fecfile-online/issues/18) : Upgrade Django to version 3.2
 
 ## Code Remediations
-* Update Protractor end-to-end tests
-* Update Django unit tests
+* [Issue #17](https://github.com/fecgov/fecfile-online/issues/17) : Update Protractor end-to-end tests
+* [Issue #15](https://github.com/fecgov/fecfile-online/issues/15) : Update Django unit tests
 
 ## Potential Upgrades
 * Upgrade of fecfile-online/front-end to Angular 13
