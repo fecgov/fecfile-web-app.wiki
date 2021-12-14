@@ -11,7 +11,7 @@ This wiki page is a living document to track the package upgrade process for fec
 
 ## Potential Upgrades
 * Upgrade of fecfile-online/front-end to Angular 13
-* Upgrade Django to version 3
+* Upgrade Django to version 4
 * Code changes, if needed, after upgrade to Postgres version 12
 
 ## Completed Changes
